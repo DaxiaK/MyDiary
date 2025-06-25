@@ -27,3 +27,25 @@
         android:icon="@drawable/ic_settings_black_24dp"
         android:title="Settings" />
 </menu>
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_diary"
+        android:icon="@drawable/ic_topic_diary"
+        android:title="@string/nav_diary" />
+    
+    <item
+        android:id="@+id/nav_calendar"
+        android:icon="@drawable/ic_menu_white_24dp"
+        android:title="@string/nav_calendar" />
+    
+    <item
+        android:id="@+id/nav_analytics"
+        android:icon="@drawable/ic_settings_white_36dp"
+        android:title="@string/nav_analytics" />
+    
+    <item
+        android:id="@+id/nav_settings"
+        android:icon="@drawable/ic_settings_black_24dp"
+        android:title="@string/nav_settings" />
+</menu>

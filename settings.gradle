@@ -1,3 +1,8 @@
 include ':app', ':gestures', ':zoomable'
 project(':gestures').projectDir = new File('lib_module/freso/gestures')
 project(':zoomable').projectDir = new File('lib_module/freso/zoomable')
+include ':app'
+include ':lib_module:freso:zoomable'
+include ':lib_module:freso:gestures'
+
+rootProject.name = "SoulNote"

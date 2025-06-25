@@ -2,3 +2,19 @@ modules = ["java-graalvm22.3"]
 
 [nix]
 channel = "stable-24_05"
+
+[workflows]
+runButton = "Build SoulNote"
+
+[[workflows.workflow]]
+name = "Build SoulNote"
+author = 44236043
+mode = "sequential"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "chmod +x gradlew"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "./gradlew assembleDebug"

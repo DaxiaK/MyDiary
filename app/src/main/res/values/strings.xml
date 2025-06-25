@@ -251,3 +251,94 @@
     <string name="photo_viewer_photo_path_fail">get photo path fail</string>
     <string name="photo_viewer_no_images">No images</string>
 </resources>
+<resources>
+    <string name="app_name">SoulNote</string>
+    <string name="app_description">Your personal digital diary and journal</string>
+    
+    <!-- Main Navigation -->
+    <string name="nav_diary">Diary</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_settings">Settings</string>
+    
+    <!-- Authentication -->
+    <string name="auth_welcome">Welcome to SoulNote</string>
+    <string name="auth_subtitle">Your thoughts, securely stored</string>
+    <string name="auth_google">Continue with Google</string>
+    <string name="auth_facebook">Continue with Facebook</string>
+    <string name="auth_email">Continue with Email</string>
+    <string name="auth_skip">Skip for now</string>
+    
+    <!-- Entry Creation -->
+    <string name="entry_title_hint">What\'s on your mind?</string>
+    <string name="entry_content_hint">Write your thoughts here...</string>
+    <string name="entry_mood">How are you feeling?</string>
+    <string name="entry_weather">Weather</string>
+    <string name="entry_location">Location</string>
+    <string name="entry_tags">Tags</string>
+    <string name="entry_save">Save Entry</string>
+    <string name="entry_encrypt">Encrypt this entry</string>
+    <string name="entry_favorite">Mark as favorite</string>
+    
+    <!-- Moods -->
+    <string name="mood_very_happy">Very Happy</string>
+    <string name="mood_happy">Happy</string>
+    <string name="mood_neutral">Neutral</string>
+    <string name="mood_sad">Sad</string>
+    <string name="mood_very_sad">Very Sad</string>
+    
+    <!-- Weather -->
+    <string name="weather_sunny">Sunny</string>
+    <string name="weather_cloudy">Cloudy</string>
+    <string name="weather_rainy">Rainy</string>
+    <string name="weather_snowy">Snowy</string>
+    <string name="weather_foggy">Foggy</string>
+    <string name="weather_windy">Windy</string>
+    
+    <!-- Analytics -->
+    <string name="analytics_mood_trends">Mood Trends</string>
+    <string name="analytics_writing_stats">Writing Statistics</string>
+    <string name="analytics_weekly">Weekly</string>
+    <string name="analytics_monthly">Monthly</string>
+    <string name="analytics_yearly">Yearly</string>
+    
+    <!-- Settings -->
+    <string name="settings_theme">Theme</string>
+    <string name="settings_security">Security</string>
+    <string name="settings_backup">Backup &amp; Sync</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_export">Export Data</string>
+    <string name="settings_about">About</string>
+    
+    <!-- Themes -->
+    <string name="theme_bright">Bright</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_amoled">AMOLED</string>
+    
+    <!-- Backup -->
+    <string name="backup_google_drive">Google Drive</string>
+    <string name="backup_local">Local Backup</string>
+    <string name="backup_auto">Auto Backup</string>
+    <string name="backup_restore">Restore</string>
+    
+    <!-- Security -->
+    <string name="security_biometric">Biometric Lock</string>
+    <string name="security_password">Password Protection</string>
+    <string name="security_encryption">Entry Encryption</string>
+    
+    <!-- AI Features -->
+    <string name="ai_mood_analysis">AI Mood Analysis</string>
+    <string name="ai_writing_prompt">Writing Prompt</string>
+    <string name="ai_summary">AI Summary</string>
+    
+    <!-- Error Messages -->
+    <string name="error_generic">Something went wrong</string>
+    <string name="error_network">Network error</string>
+    <string name="error_authentication">Authentication failed</string>
+    <string name="error_encryption">Encryption error</string>
+    
+    <!-- Success Messages -->
+    <string name="success_entry_saved">Entry saved successfully</string>
+    <string name="success_backup_created">Backup created successfully</string>
+    <string name="success_data_exported">Data exported successfully</string>
+</resources>
