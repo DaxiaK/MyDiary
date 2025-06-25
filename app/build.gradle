@@ -4,15 +4,13 @@ android {
     compileSdkVersion 25
     buildToolsVersion '25.0.1'
     defaultConfig {
-        applicationId "com.kiminonawa.mydiary"
-        minSdkVersion 17
-        targetSdkVersion 25
+        applicationId "com.soulnote.app"
+        minSdkVersion 21
+        targetSdkVersion 33
 
-        // versionName rule
-        // version.yyMMDD_BuildCount_OPTION ,
-        // BuildCount_OPTION: D = demo , A = alpha,  H = hotfix
-        versionCode 35
-        versionName "0.3.0.170424_1_A"
+        // SoulNote version
+        versionCode 1
+        versionName "1.0.0"
         testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner"
     }
     buildTypes {
@@ -73,8 +71,24 @@ dependencies {
     annotationProcessor 'com.jakewharton:butterknife-compiler:8.5.1'
 
     //Google Lib
-    compile 'com.google.android.gms:play-services-places:10.2.1'
-
+    compile 'com.google.android.gms:play-services-places:17.0.0'
+    compile 'com.google.android.gms:play-services-auth:20.7.0'
+    compile 'com.google.apis:google-api-services-drive:v3-rev197-1.25.0'
+    compile 'com.google.api-client:google-api-client-android:1.32.1'
+    
+    // Social Login
+    compile 'com.facebook.android:facebook-login:16.2.0'
+    
+    // AI Integration
+    compile 'com.squareup.okhttp3:okhttp:4.12.0'
+    compile 'com.squareup.retrofit2:retrofit:2.9.0'
+    compile 'com.squareup.retrofit2:converter-gson:2.9.0'
+    
+    // Material Design
+    compile 'com.google.android.material:material:1.9.0'
+    
+    // Calendar improvements
+    compile 'com.github.prolificinteractive:material-calendarview:2.0.1'
 
     compile project(path: ':zoomable')
 }

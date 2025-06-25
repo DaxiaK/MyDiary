@@ -72,3 +72,21 @@
 
 
 </resources>
+<!-- Modern SoulNote Color Palette -->
+<color name="purple_primary">#8B5CF6</color>
+<color name="purple_primary_dark">#7C3AED</color>
+<color name="purple_accent">#A78BFA</color>
+<color name="cream_background">#FEF7ED</color>
+<color name="dark_background">#1F1F1F</color>
+<color name="amoled_black">#000000</color>
+<color name="text_primary_light">#374151</color>
+<color name="text_primary_dark">#F9FAFB</color>
+<color name="surface_light">#FFFFFF</color>
+<color name="surface_dark">#2D2D2D</color>
+<color name="gradient_start">#8B5CF6</color>
+<color name="gradient_end">#EC4899</color>
+
+<!-- Theme Mode Colors -->
+<color name="bright_mode_bg">#FFFFFF</color>
+<color name="dark_mode_bg">#1F1F1F</color>
+<color name="amoled_mode_bg">#000000</color>

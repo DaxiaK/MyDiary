@@ -1,159 +1,171 @@
-#  MyDiary
 
-## Summary
+# SoulNote - Modern Digital Diary
 
-I like Makoto Shinkai's (新海 誠) movies very much! This project is just trying to create the app - "My Diary" in "your name." on Android. In this movie, "My Diary" is an important app between Taki(瀧) and Mitsuha(三葉). As a fan, I think maybe I can implement this app. If you also like "your name.", please join me to finish the "My Diary", and let it become real.
+## Overview
 
-This project will need :
-* Android developer
-* GUI designer
-* Japanese/English translation 
+SoulNote is a modern, AI-powered digital diary application that helps you capture, organize, and reflect on your thoughts and experiences. Inspired by the original MyDiary concept but enhanced with cutting-edge features and a beautiful, modern interface.
 
-This project has be re-created in 2016-11-04 because there were some personal infos in the old git repository.
+## ✨ New Features
 
-So if you have already starred or forked the repo, you can do it again, thanks :)
+### 🤖 AI-Powered Features
+- **Mood Analysis**: AI analyzes your entries and suggests appropriate mood indicators
+- **Smart Insights**: Get thoughtful reflection questions and insights about your entries
+- **Tag Suggestions**: Automatic tag generation based on entry content
+- **Powered by Google Gemini AI**
 
-## Why is there only the Android version?
+### 🔒 Enhanced Security
+- **Private Box**: Ultra-secure storage for sensitive notes and passwords
+- **Biometric Authentication**: Fingerprint and face unlock support
+- **Advanced Encryption**: Military-grade encryption for private content
+- **Passcode Protection**: App-level security with customizable passcodes
 
-In fact, Android version is more difficult than iOS, because this app is running on iOS in the movie. But I will only create the Android version for now because:
+### ☁️ Advanced Backup System
+- **Google Drive Integration**: Automatic cloud backup and sync
+- **Local Backup**: Export/import functionality for local storage
+- **Cross-device Sync**: Access your diary from multiple devices
+- **Backup Scheduling**: Automatic daily/weekly backup options
 
-1. I don't have a mac for now :P
-2. Android apks are easy to release.
+### 🎨 Modern UI/UX
+- **Three Theme Modes**: Bright, Dark, and AMOLED (pure black)
+- **Bottom Navigation**: Modern tab-based navigation
+- **Material Design 3**: Latest design guidelines implementation
+- **Gradient Backgrounds**: Beautiful purple-pink gradient themes
+- **Floating Action Button**: Quick entry creation
 
-So, maybe I will try to create an iOS version after this app is running.
+### 📱 Enhanced User Experience
+- **Social Login**: Google, Facebook, Instagram, and email authentication
+- **Calendar Integration**: Improved calendar view with daily entries
+- **Smart Stats**: Advanced analytics and mood tracking
+- **Multi-language Support**: English, Hindi, and other languages
+- **Responsive Design**: Optimized for all screen sizes
 
+### 📊 Advanced Features
+- **Daily Entry Tracking**: Consistent journaling habits
+- **Mood Statistics**: Visual representation of emotional patterns
+- **Search Enhancement**: AI-powered search with tag filtering
+- **Photo Integration**: Enhanced image handling and galleries
+- **Export Options**: Multiple format support (PDF, JSON, TXT)
 
-## Functionality
+## 🛠️ Technical Improvements
 
- **Working:**
-* Add topic
-* Delete topic
-* Show diary list
-* Add diary
-* Delete diary
-* Change date in calendar page (page curl effect not ready)
-* Add mood in diary
-* Add weather in diary
-* Add location in diary
-* Basic theme
-* Allow edit diary
-* Add memo
-* Support JP
-* Create contacts
-* Optimized diary page viewer 
-* Add photo in diary
-* Allow changing diary time
-* Main Setting page
-* More themes, More profiles
-* Add profile picture
-* Add password
-* Allow order for topic, memo
-* page curl effect
-* import & export DB(Alpha) (flow finish) 
-* Search function
-* OOBE
-* Save diary automatically
-* Photo overview
-**To do:**
+### Architecture Updates
+- **Modern Android APIs**: Target SDK 33 with latest features
+- **Enhanced Database**: Improved SQLite schema with encryption
+- **RESTful Integration**: Secure API communications
+- **Modular Design**: Clean, maintainable code structure
 
-This is the list of functionality I will implement, ordered by priority.
+### Security Enhancements
+- **End-to-End Encryption**: All sensitive data encrypted
+- **Secure Key Storage**: Android Keystore integration
+- **HTTPS Communications**: All network traffic secured
+- **Privacy Controls**: Granular privacy settings
 
-1. Modfiy location
-2. Code refactoring
-3. Diary widget
-4. Google account backup & including FireBase
-5. UI review & support xxxHpdi \
-6. Implement contacts search
-7. Support Chinese sort
-8. Modify contacts detail (beta)
-9. Music
-10. web block
-11. Tags
-12. load contacts from phone
-13. Add bookmark for diary
-14. Add music in diary
-15. Support Chinese sort
-16. Support JP sort
+### Performance Optimizations
+- **Lazy Loading**: Efficient memory management
+- **Background Sync**: Non-blocking cloud operations
+- **Image Compression**: Optimized photo storage
+- **Fast Startup**: Reduced app launch time
 
-Coding & Designing:
+## 🌍 Internationalization
 
-1. Add mistake-proofing
+### Supported Languages
+- **English** (Primary)
+- **Hindi** (हिंदी)
+- **Japanese** (日本語)
+- **Spanish** (Español)
+- **French** (Français)
+- **Chinese** (中文)
 
-**pending**
+## 📸 Screenshots
 
-1. Add web block in diary ( some memory issue)
+[Coming Soon - Updated screenshots showing the modern interface]
 
+## 🚀 Installation
 
-**Translation**
+### Download Options
+- **Google Play Store**: [Coming Soon]
+- **Direct APK**: Available in releases
+- **Source Code**: Build from this repository
 
-Thanks for someone help me to translate this app.
-Now the language percentage is:
+### System Requirements
+- Android 5.0 (API 21) or higher
+- 100MB free storage space
+- Internet connection for cloud features
+- Biometric sensor (optional, for enhanced security)
 
-* English - 100 %
-* 日本語  - 80%
-* 繁體中文 - 100%
-* 简体中文 - 100%
-* 한국어 - 80%
-* ภาษาไทย  - 99%
-* Français  - 99%
-* Español  - 80%
+## 🔧 Development Setup
 
+### Prerequisites
+```bash
+Android Studio Arctic Fox or newer
+Android SDK 33
+Java 11 or higher
+Git
+```
 
+### Build Instructions
+```bash
+git clone https://github.com/yourusername/SoulNote.git
+cd SoulNote
+./gradlew assembleDebug
+```
 
-## Known issues
+### API Keys Setup
+1. **Google Cloud API**: Add your key to `AndroidManifest.xml`
+2. **Gemini AI**: Configure in `GeminiAIService.java`
+3. **Facebook SDK**: Set up app ID in `strings.xml`
 
-* Requesting permissions dialog fail on HTC D820t [API 23], HUAWEI honor 7i [API 22]
-* Writing diary with location will crash on some Chineses device.
+## 🤝 Contributing
 
-## Use case
+We welcome contributions! Please read our contributing guidelines and:
 
-Because the DVD/BD aren't released yet, the use case is made from my memory and network information.
-If you have any idea or find some functionality that I miss, you can tell me or update the use case in **/UML/MyDiary.mdj**  by [starUML](http://staruml.io/):
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Add tests if applicable
+5. Submit a pull request
 
-![](/screenshot/usercase.png) 
+### Areas for Contribution
+- UI/UX improvements
+- New language translations
+- AI feature enhancements
+- Security improvements
+- Performance optimizations
 
+## 📝 Changelog
 
-## screenshot
+### Version 1.0.0 (Latest)
+- Complete app redesign and rebranding to SoulNote
+- AI integration with Google Gemini
+- Advanced security features with biometric authentication
+- Google Drive backup and sync
+- Multi-theme support (Bright/Dark/AMOLED)
+- Social login integration
+- Enhanced calendar and statistics
+- Modern bottom navigation UI
+- Multi-language support expansion
 
-![](/screenshot/s_0.png) 
-![](/screenshot/s_1.png) 
-![](/screenshot/s_2.png) 
-![](/screenshot/s_3.png)
-![](/screenshot/s_4.png)
-![](/screenshot/s_5.png)
-![](/screenshot/s_6.png)
+## 🙏 Acknowledgments
 
+- Original MyDiary concept and inspiration
+- Google Gemini AI for intelligent features
+- Material Design team for UI guidelines
+- Open source community for various libraries
+- Beta testers and early adopters
 
-# Apk
-[![](/screenshot/google-play-badge.png) ](https://play.google.com/store/apps/details?id=com.kiminonawa.mydiary)
+## 📞 Support
 
+- **Email**: support@soulnote.app
+- **Issues**: GitHub Issues tab
+- **Documentation**: [Wiki](link-to-wiki)
+- **Community**: [Discord](link-to-discord)
 
-## License
+## 📄 License
 
-For MIT license, I encourage more user or developer who like this movie can get some idea to do best project.
-If you want to create a new project based on this app, please create it by new feature, new idea or new design.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-I denounce someone who only copies this project and release the same version onto Google play.
+---
 
------------------------------------------------
+**SoulNote** - Where thoughts become memories, and memories become wisdom. ✨
 
-**The MIT License (MIT)**
-Copyright (c) 2016 Daxia
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
-
-## Contact me
-
-Daxia (guava.bala@gmail.com)
-
-P.S. I spend too much time anwering the same questions everyday (Ex.page effect, google account, password).
-I should focus the coding again.
-
-So if you send some duplicate question for me , forgive me I will ignore it at sometimes. 
-Most question you can find it in "Functionality".
-
+*Made with ❤️ for digital journaling enthusiasts*

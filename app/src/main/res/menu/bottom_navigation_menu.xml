@@ -1,0 +1,29 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="Home" />
+    
+    <item
+        android:id="@+id/nav_entries"
+        android:icon="@drawable/ic_book"
+        android:title="Entries" />
+    
+    <item
+        android:id="@+id/nav_add"
+        android:icon="@drawable/ic_add_white_24dp"
+        android:title="Add"
+        android:visible="false" />
+    
+    <item
+        android:id="@+id/nav_stats"
+        android:icon="@drawable/ic_stats"
+        android:title="Stats" />
+    
+    <item
+        android:id="@+id/nav_settings"
+        android:icon="@drawable/ic_settings_black_24dp"
+        android:title="Settings" />
+</menu>
