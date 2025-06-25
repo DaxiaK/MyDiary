@@ -1,6 +1,40 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">MyDiary</string>
+    <string name="app_name">SoulNote</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_entries">Entries</string>
+    <string name="nav_add">Add</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Theme Settings -->
+    <string name="theme_bright_mode">Bright Mode</string>
+    <string name="theme_dark_mode">Dark Mode</string>
+    <string name="theme_amoled_mode">AMOLED Mode</string>
+
+    <!-- AI Features -->
+    <string name="ai_mood_analysis">AI Mood Analysis</string>
+    <string name="ai_insights">AI Insights</string>
+    <string name="ai_tags_suggestion">AI Tag Suggestions</string>
+
+    <!-- Private Box -->
+    <string name="private_box">Private Box</string>
+    <string name="private_box_subtitle">Secure notes with extra protection</string>
+    <string name="biometric_required">Biometric authentication required</string>
+
+    <!-- Backup -->
+    <string name="google_drive_backup">Google Drive Backup</string>
+    <string name="local_backup">Local Backup</string>
+    <string name="backup_in_progress">Backup in progress...</string>
+    <string name="backup_success">Backup completed successfully</string>
+    <string name="restore_success">Restore completed successfully</string>
+
+    <!-- Social Login -->
+    <string name="sign_in_google">Sign in with Google</string>
+    <string name="sign_in_facebook">Sign in with Facebook</string>
+    <string name="sign_in_email">Sign in with Email</string>
 
     <!--Release Note-->
     <string name="release_note_title">Release note</string>

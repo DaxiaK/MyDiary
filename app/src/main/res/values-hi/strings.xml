@@ -1,0 +1,39 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">सोलनोट</string>
+    
+    <!-- Bottom Navigation -->
+    <string name="nav_home">होम</string>
+    <string name="nav_entries">एंट्रीज</string>
+    <string name="nav_add">जोड़ें</string>
+    <string name="nav_stats">आंकड़े</string>
+    <string name="nav_settings">सेटिंग्स</string>
+    
+    <!-- Theme Settings -->
+    <string name="theme_bright_mode">उज्ज्वल मोड</string>
+    <string name="theme_dark_mode">डार्क मोड</string>
+    <string name="theme_amoled_mode">एमोलेड मोड</string>
+    
+    <!-- AI Features -->
+    <string name="ai_mood_analysis">एआई मूड विश्लेषण</string>
+    <string name="ai_insights">एआई अंतर्दृष्टि</string>
+    <string name="ai_tags_suggestion">एआई टैग सुझाव</string>
+    
+    <!-- Private Box -->
+    <string name="private_box">निजी बॉक्स</string>
+    <string name="private_box_subtitle">अतिरिक्त सुरक्षा के साथ सुरक्षित नोट्स</string>
+    <string name="biometric_required">बायोमेट्रिक प्रमाणीकरण आवश्यक</string>
+    
+    <!-- Backup -->
+    <string name="google_drive_backup">गूगल ड्राइव बैकअप</string>
+    <string name="local_backup">स्थानीय बैकअप</string>
+    <string name="backup_in_progress">बैकअप प्रगति में...</string>
+    <string name="backup_success">बैकअप सफलतापूर्वक पूरा हुआ</string>
+    <string name="restore_success">रिस्टोर सफलतापूर्वक पूरा हुआ</string>
+    
+    <!-- Social Login -->
+    <string name="sign_in_google">गूगल के साथ साइन इन करें</string>
+    <string name="sign_in_facebook">फेसबुक के साथ साइन इन करें</string>
+    <string name="sign_in_email">ईमेल के साथ साइन इन करें</string>
+</resources>
