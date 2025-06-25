@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.backup;
+package com.soulnote.app.backup;
 
 import android.os.Environment;
 

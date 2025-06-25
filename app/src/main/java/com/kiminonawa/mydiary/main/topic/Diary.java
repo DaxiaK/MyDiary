@@ -1,6 +1,6 @@
-package com.kiminonawa.mydiary.main.topic;
+package com.soulnote.app.main.topic;
 
-import com.kiminonawa.mydiary.R;
+import com.soulnote.app.R;
 
 /**
  * Created by daxia on 2016/10/17.

@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.shared;
+package com.soulnote.app.shared;
 
 /**
  * Created by daxia on 2016/11/7.

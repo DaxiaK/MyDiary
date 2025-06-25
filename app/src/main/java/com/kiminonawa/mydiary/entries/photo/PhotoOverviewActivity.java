@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.entries.photo;
+package com.soulnote.app.entries.photo;
 
 import android.content.Intent;
 import android.net.Uri;
@@ -10,8 +10,8 @@ import android.view.View;
 import android.widget.RelativeLayout;
 import android.widget.Toast;
 
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.shared.FileManager;
+import com.soulnote.app.R;
+import com.soulnote.app.shared.FileManager;
 
 import java.io.File;
 import java.util.ArrayList;

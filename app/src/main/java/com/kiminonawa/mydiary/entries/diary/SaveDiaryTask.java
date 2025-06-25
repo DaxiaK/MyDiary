@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.entries.diary;
+package com.soulnote.app.entries.diary;
 
 import android.app.ProgressDialog;
 import android.content.Context;
@@ -6,11 +6,11 @@ import android.os.AsyncTask;
 import android.util.Log;
 import android.widget.Toast;
 
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.db.DBManager;
-import com.kiminonawa.mydiary.entries.diary.item.DiaryItemHelper;
-import com.kiminonawa.mydiary.entries.diary.item.IDairyRow;
-import com.kiminonawa.mydiary.shared.FileManager;
+import com.soulnote.app.R;
+import com.soulnote.app.db.DBManager;
+import com.soulnote.app.entries.diary.item.DiaryItemHelper;
+import com.soulnote.app.entries.diary.item.IDairyRow;
+import com.soulnote.app.shared.FileManager;
 
 import java.io.File;
 

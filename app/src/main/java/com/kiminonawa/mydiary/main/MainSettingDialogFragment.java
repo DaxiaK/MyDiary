@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.main;
+package com.soulnote.app.main;
 
 import android.app.Dialog;
 import android.content.Intent;
@@ -12,12 +12,12 @@ import android.view.ViewGroup;
 import android.widget.ImageView;
 import android.widget.RelativeLayout;
 
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.backup.BackupActivity;
-import com.kiminonawa.mydiary.security.PasswordActivity;
-import com.kiminonawa.mydiary.setting.SettingActivity;
-import com.kiminonawa.mydiary.shared.MyDiaryApplication;
-import com.kiminonawa.mydiary.shared.ThemeManager;
+import com.soulnote.app.R;
+import com.soulnote.app.backup.BackupActivity;
+import com.soulnote.app.security.PasswordActivity;
+import com.soulnote.app.setting.SettingActivity;
+import com.soulnote.app.shared.MyDiaryApplication;
+import com.soulnote.app.shared.ThemeManager;
 
 
 /**

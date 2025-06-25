@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.main.topic;
+package com.soulnote.app.main.topic;
 
 import android.support.annotation.DrawableRes;
 

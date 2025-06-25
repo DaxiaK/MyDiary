@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.shared;
+package com.soulnote.app.shared;
 
 import android.annotation.TargetApi;
 import android.app.Activity;
@@ -16,7 +16,7 @@ import android.provider.OpenableColumns;
 import android.support.v4.app.Fragment;
 import android.util.Log;
 
-import com.kiminonawa.mydiary.main.topic.ITopic;
+import com.soulnote.app.main.topic.ITopic;
 
 import org.apache.commons.io.FileUtils;
 

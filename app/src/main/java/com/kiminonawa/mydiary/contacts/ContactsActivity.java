@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.contacts;
+package com.soulnote.app.contacts;
 
 import android.database.Cursor;
 import android.graphics.PorterDuff;
@@ -12,12 +12,12 @@ import android.widget.ImageView;
 import android.widget.RelativeLayout;
 import android.widget.TextView;
 
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.db.DBManager;
-import com.kiminonawa.mydiary.shared.SPFManager;
-import com.kiminonawa.mydiary.shared.ThemeManager;
-import com.kiminonawa.mydiary.shared.gui.LetterComparator;
-import com.kiminonawa.mydiary.shared.statusbar.ChinaPhoneHelper;
+import com.soulnote.app.R;
+import com.soulnote.app.db.DBManager;
+import com.soulnote.app.shared.SPFManager;
+import com.soulnote.app.shared.ThemeManager;
+import com.soulnote.app.shared.gui.LetterComparator;
+import com.soulnote.app.shared.statusbar.ChinaPhoneHelper;
 
 import net.sourceforge.pinyin4j.PinyinHelper;
 

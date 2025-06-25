@@ -1,9 +1,9 @@
-package com.kiminonawa.mydiary.entries;
+package com.soulnote.app.entries;
 
 
 import android.support.v4.app.Fragment;
 
-import com.kiminonawa.mydiary.entries.entries.EntriesEntity;
+import com.soulnote.app.entries.entries.EntriesEntity;
 
 import java.util.List;
 

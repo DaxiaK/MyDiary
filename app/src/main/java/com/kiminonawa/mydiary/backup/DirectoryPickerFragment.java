@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.backup;
+package com.soulnote.app.backup;
 
 import android.graphics.Color;
 import android.os.Bundle;
@@ -8,8 +8,8 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.Button;
 
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.shared.ThemeManager;
+import com.soulnote.app.R;
+import com.soulnote.app.shared.ThemeManager;
 import com.nononsenseapps.filepicker.FilePickerFragment;
 
 import java.io.File;

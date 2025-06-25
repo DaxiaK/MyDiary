@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.oobe;
+package com.soulnote.app.oobe;
 
 /**
  * Created by daxia on 2017/3/29.

@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.oobe;
+package com.soulnote.app.oobe;
 
 import android.app.Activity;
 import android.graphics.Point;

@@ -1,11 +1,11 @@
-package com.kiminonawa.mydiary.main;
+package com.soulnote.app.main;
 
 import android.os.Bundle;
 import android.support.v7.app.AppCompatActivity;
 import android.widget.TextView;
 
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.shared.statusbar.ChinaPhoneHelper;
+import com.soulnote.app.R;
+import com.soulnote.app.shared.statusbar.ChinaPhoneHelper;
 
 /**
  * Created by daxia on 2016/12/1.

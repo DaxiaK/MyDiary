@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.entries.diary;
+package com.soulnote.app.entries.diary;
 
 import android.app.ProgressDialog;
 import android.content.Context;
@@ -7,10 +7,10 @@ import android.net.Uri;
 import android.os.AsyncTask;
 import android.util.Log;
 
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.shared.photo.BitmapHelper;
-import com.kiminonawa.mydiary.shared.photo.ExifUtil;
-import com.kiminonawa.mydiary.shared.FileManager;
+import com.soulnote.app.R;
+import com.soulnote.app.shared.photo.BitmapHelper;
+import com.soulnote.app.shared.photo.ExifUtil;
+import com.soulnote.app.shared.FileManager;
 
 import java.io.FileOutputStream;
 import java.io.IOException;

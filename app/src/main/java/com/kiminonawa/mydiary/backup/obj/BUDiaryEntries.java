@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.backup.obj;
+package com.soulnote.app.backup.obj;
 
 import java.util.List;
 

@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.db;
+package com.soulnote.app.db;
 
 import android.content.ContentValues;
 import android.content.Context;
@@ -7,7 +7,7 @@ import android.database.sqlite.SQLiteDatabase;
 import android.database.sqlite.SQLiteOpenHelper;
 import android.graphics.Color;
 
-import com.kiminonawa.mydiary.entries.diary.item.IDairyRow;
+import com.soulnote.app.entries.diary.item.IDairyRow;
 
 import static com.kiminonawa.mydiary.db.DBStructure.ContactsEntry;
 import static com.kiminonawa.mydiary.db.DBStructure.DiaryEntry;

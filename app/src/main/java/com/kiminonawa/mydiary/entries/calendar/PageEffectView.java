@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.entries.calendar;
+package com.soulnote.app.entries.calendar;
 
 import android.content.Context;
 import android.graphics.Bitmap;
@@ -18,9 +18,9 @@ import android.view.View;
 import android.widget.Scroller;
 
 import com.facebook.device.yearclass.YearClass;
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.shared.ScreenHelper;
-import com.kiminonawa.mydiary.shared.statusbar.ChinaPhoneHelper;
+import com.soulnote.app.R;
+import com.soulnote.app.shared.ScreenHelper;
+import com.soulnote.app.shared.statusbar.ChinaPhoneHelper;
 
 import java.util.Calendar;
 

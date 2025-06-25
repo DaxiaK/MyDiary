@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.main;
+package com.soulnote.app.main;
 
 import android.content.Intent;
 import android.support.v4.view.ViewCompat;
@@ -23,14 +23,14 @@ import com.h6ah4i.android.widget.advrecyclerview.swipeable.action.SwipeResultAct
 import com.h6ah4i.android.widget.advrecyclerview.swipeable.action.SwipeResultActionDefault;
 import com.h6ah4i.android.widget.advrecyclerview.swipeable.action.SwipeResultActionMoveToSwipedDirection;
 import com.h6ah4i.android.widget.advrecyclerview.utils.AbstractSwipeableItemViewHolder;
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.contacts.ContactsActivity;
-import com.kiminonawa.mydiary.db.DBManager;
-import com.kiminonawa.mydiary.entries.DiaryActivity;
-import com.kiminonawa.mydiary.main.topic.ITopic;
-import com.kiminonawa.mydiary.memo.MemoActivity;
-import com.kiminonawa.mydiary.shared.ThemeManager;
-import com.kiminonawa.mydiary.shared.ViewTools;
+import com.soulnote.app.R;
+import com.soulnote.app.contacts.ContactsActivity;
+import com.soulnote.app.db.DBManager;
+import com.soulnote.app.entries.DiaryActivity;
+import com.soulnote.app.main.topic.ITopic;
+import com.soulnote.app.memo.MemoActivity;
+import com.soulnote.app.shared.ThemeManager;
+import com.soulnote.app.shared.ViewTools;
 
 import java.util.ArrayList;
 import java.util.List;

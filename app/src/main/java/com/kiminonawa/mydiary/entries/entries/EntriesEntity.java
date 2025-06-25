@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.entries.entries;
+package com.soulnote.app.entries.entries;
 
 import android.support.annotation.NonNull;
 

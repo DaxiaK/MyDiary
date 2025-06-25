@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.entries.calendar;
+package com.soulnote.app.entries.calendar;
 
 
 import android.graphics.PorterDuff;
@@ -11,10 +11,10 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.RelativeLayout;
 
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.entries.BaseDiaryFragment;
-import com.kiminonawa.mydiary.entries.DiaryActivity;
-import com.kiminonawa.mydiary.shared.ThemeManager;
+import com.soulnote.app.R;
+import com.soulnote.app.entries.BaseDiaryFragment;
+import com.soulnote.app.entries.DiaryActivity;
+import com.soulnote.app.shared.ThemeManager;
 import com.prolificinteractive.materialcalendarview.CalendarDay;
 import com.prolificinteractive.materialcalendarview.CalendarMode;
 import com.prolificinteractive.materialcalendarview.DayViewDecorator;

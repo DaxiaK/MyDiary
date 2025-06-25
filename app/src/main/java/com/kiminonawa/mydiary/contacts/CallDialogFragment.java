@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.contacts;
+package com.soulnote.app.contacts;
 
 import android.Manifest;
 import android.app.Dialog;
@@ -21,9 +21,9 @@ import android.widget.RelativeLayout;
 import android.widget.TextView;
 import android.widget.Toast;
 
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.shared.ThemeManager;
-import com.kiminonawa.mydiary.shared.gui.MyDiaryButton;
+import com.soulnote.app.R;
+import com.soulnote.app.shared.ThemeManager;
+import com.soulnote.app.shared.gui.MyDiaryButton;
 
 
 /**

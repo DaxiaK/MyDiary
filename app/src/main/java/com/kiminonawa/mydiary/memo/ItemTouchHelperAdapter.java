@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.memo;
+package com.soulnote.app.memo;
 
 /**
  * Created by daxia on 2017/1/5.

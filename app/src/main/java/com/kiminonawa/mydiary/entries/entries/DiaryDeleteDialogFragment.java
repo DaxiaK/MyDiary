@@ -1,13 +1,13 @@
-package com.kiminonawa.mydiary.entries.entries;
+package com.soulnote.app.entries.entries;
 
 import android.os.Bundle;
 import android.support.annotation.Nullable;
 import android.view.View;
 
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.db.DBManager;
-import com.kiminonawa.mydiary.shared.FileManager;
-import com.kiminonawa.mydiary.shared.gui.CommonDialogFragment;
+import com.soulnote.app.R;
+import com.soulnote.app.db.DBManager;
+import com.soulnote.app.shared.FileManager;
+import com.soulnote.app.shared.gui.CommonDialogFragment;
 
 import java.io.IOException;
 

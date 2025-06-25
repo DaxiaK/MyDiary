@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.shared.gui;
+package com.soulnote.app.shared.gui;
 
 import android.app.Dialog;
 import android.os.Bundle;
@@ -10,8 +10,8 @@ import android.view.Window;
 import android.widget.RelativeLayout;
 import android.widget.TextView;
 
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.shared.ThemeManager;
+import com.soulnote.app.R;
+import com.soulnote.app.shared.ThemeManager;
 
 /**
  * Created by daxia on 2016/10/27.

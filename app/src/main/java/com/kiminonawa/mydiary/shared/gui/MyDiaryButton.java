@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.shared.gui;
+package com.soulnote.app.shared.gui;
 
 import android.annotation.TargetApi;
 import android.content.Context;
@@ -7,10 +7,10 @@ import android.os.Build;
 import android.util.AttributeSet;
 import android.widget.Button;
 
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.shared.ColorTools;
-import com.kiminonawa.mydiary.shared.ScreenHelper;
-import com.kiminonawa.mydiary.shared.ThemeManager;
+import com.soulnote.app.R;
+import com.soulnote.app.shared.ColorTools;
+import com.soulnote.app.shared.ScreenHelper;
+import com.soulnote.app.shared.ThemeManager;
 
 /**
  * Created by daxia on 2016/11/13.

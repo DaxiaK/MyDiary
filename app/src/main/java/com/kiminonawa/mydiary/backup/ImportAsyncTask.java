@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.backup;
+package com.soulnote.app.backup;
 
 import android.app.ProgressDialog;
 import android.content.Context;
@@ -7,14 +7,14 @@ import android.util.Log;
 import android.widget.Toast;
 
 import com.google.gson.Gson;
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.backup.obj.BUContactsEntries;
-import com.kiminonawa.mydiary.backup.obj.BUDiaryEntries;
-import com.kiminonawa.mydiary.backup.obj.BUDiaryItem;
-import com.kiminonawa.mydiary.backup.obj.BUMemoEntries;
-import com.kiminonawa.mydiary.db.DBManager;
-import com.kiminonawa.mydiary.main.topic.ITopic;
-import com.kiminonawa.mydiary.shared.FileManager;
+import com.soulnote.app.R;
+import com.soulnote.app.backup.obj.BUContactsEntries;
+import com.soulnote.app.backup.obj.BUDiaryEntries;
+import com.soulnote.app.backup.obj.BUDiaryItem;
+import com.soulnote.app.backup.obj.BUMemoEntries;
+import com.soulnote.app.db.DBManager;
+import com.soulnote.app.main.topic.ITopic;
+import com.soulnote.app.shared.FileManager;
 
 import org.apache.commons.io.FileUtils;
 

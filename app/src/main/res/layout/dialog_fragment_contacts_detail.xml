@@ -70,7 +70,7 @@
         android:layout_marginTop="10dp">
 
 
-        <com.kiminonawa.mydiary.shared.gui.MyDiaryButton
+        <com.soulnote.app.shared.gui.MyDiaryButton
             android:id="@+id/But_contacts_detail_delete"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -80,7 +80,7 @@
             android:text="@string/dialog_button_delete"
             android:textAllCaps="false" />
 
-        <com.kiminonawa.mydiary.shared.gui.MyDiaryButton
+        <com.soulnote.app.shared.gui.MyDiaryButton
             android:id="@+id/But_contacts_detail_ok"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -90,7 +90,7 @@
             android:text="@string/dialog_button_ok"
             android:textAllCaps="false" />
 
-        <com.kiminonawa.mydiary.shared.gui.MyDiaryButton
+        <com.soulnote.app.shared.gui.MyDiaryButton
             android:id="@+id/But_contacts_detail_cancel"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"

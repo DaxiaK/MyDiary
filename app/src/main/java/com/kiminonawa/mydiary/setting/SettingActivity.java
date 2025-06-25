@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.setting;
+package com.soulnote.app.setting;
 
 import android.content.Intent;
 import android.graphics.BitmapFactory;
@@ -14,15 +14,15 @@ import android.widget.ImageView;
 import android.widget.Spinner;
 import android.widget.Toast;
 
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.shared.ColorTools;
-import com.kiminonawa.mydiary.shared.FileManager;
-import com.kiminonawa.mydiary.shared.OldVersionHelper;
-import com.kiminonawa.mydiary.shared.PermissionHelper;
-import com.kiminonawa.mydiary.shared.SPFManager;
-import com.kiminonawa.mydiary.shared.ScreenHelper;
-import com.kiminonawa.mydiary.shared.ThemeManager;
-import com.kiminonawa.mydiary.shared.statusbar.ChinaPhoneHelper;
+import com.soulnote.app.R;
+import com.soulnote.app.shared.ColorTools;
+import com.soulnote.app.shared.FileManager;
+import com.soulnote.app.shared.OldVersionHelper;
+import com.soulnote.app.shared.PermissionHelper;
+import com.soulnote.app.shared.SPFManager;
+import com.soulnote.app.shared.ScreenHelper;
+import com.soulnote.app.shared.ThemeManager;
+import com.soulnote.app.shared.statusbar.ChinaPhoneHelper;
 import com.yalantis.ucrop.UCrop;
 
 import java.io.File;

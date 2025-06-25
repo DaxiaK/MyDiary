@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.shared.statusbar;
+package com.soulnote.app.shared.statusbar;
 
 /**
  * Created by daxia on 2017/3/28.

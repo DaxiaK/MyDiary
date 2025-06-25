@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.shared.gui;
+package com.soulnote.app.shared.gui;
 
 import android.annotation.TargetApi;
 import android.content.Context;

@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.main;
+package com.soulnote.app.main;
 
 import android.app.Dialog;
 import android.os.Bundle;
@@ -10,7 +10,7 @@ import android.view.ViewGroup;
 import android.view.Window;
 import android.widget.Button;
 
-import com.kiminonawa.mydiary.R;
+import com.soulnote.app.R;
 import com.larswerkman.holocolorpicker.ColorPicker;
 import com.larswerkman.holocolorpicker.SVBar;
 

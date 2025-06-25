@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.shared.statusbar;
+package com.soulnote.app.shared.statusbar;
 
 import android.app.Activity;
 import android.view.Window;

@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.entries.calendar;
+package com.soulnote.app.entries.calendar;
 
 import android.content.Context;
 import android.graphics.Canvas;
@@ -7,9 +7,9 @@ import android.graphics.Paint;
 import android.graphics.Rect;
 import android.graphics.Typeface;
 
-import com.kiminonawa.mydiary.shared.ScreenHelper;
-import com.kiminonawa.mydiary.shared.ThemeManager;
-import com.kiminonawa.mydiary.shared.TimeTools;
+import com.soulnote.app.shared.ScreenHelper;
+import com.soulnote.app.shared.ThemeManager;
+import com.soulnote.app.shared.TimeTools;
 
 import java.util.Calendar;
 

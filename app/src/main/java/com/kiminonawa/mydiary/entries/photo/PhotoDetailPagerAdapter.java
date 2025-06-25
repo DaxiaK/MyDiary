@@ -10,7 +10,7 @@
  * CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
  */
 
-package com.kiminonawa.mydiary.entries.photo;
+package com.soulnote.app.entries.photo;
 
 import android.net.Uri;
 import android.support.v4.app.Fragment;

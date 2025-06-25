@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.backup;
+package com.soulnote.app.backup;
 
 import android.app.Activity;
 import android.content.Intent;
@@ -12,9 +12,9 @@ import android.view.View;
 import android.widget.TextView;
 import android.widget.Toast;
 
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.main.MainActivity;
-import com.kiminonawa.mydiary.shared.gui.MyDiaryButton;
+import com.soulnote.app.R;
+import com.soulnote.app.main.MainActivity;
+import com.soulnote.app.shared.gui.MyDiaryButton;
 import com.nononsenseapps.filepicker.FilePickerActivity;
 
 import java.io.File;

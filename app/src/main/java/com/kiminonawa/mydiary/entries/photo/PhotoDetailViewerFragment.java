@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.entries.photo;
+package com.soulnote.app.entries.photo;
 
 import android.net.Uri;
 import android.os.Build;
@@ -13,7 +13,7 @@ import com.facebook.drawee.backends.pipeline.Fresco;
 import com.facebook.drawee.interfaces.DraweeController;
 import com.facebook.samples.zoomable.DoubleTapGestureListener;
 import com.facebook.samples.zoomable.ZoomableDraweeView;
-import com.kiminonawa.mydiary.R;
+import com.soulnote.app.R;
 
 import butterknife.BindView;
 import butterknife.ButterKnife;

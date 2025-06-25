@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.contacts;
+package com.soulnote.app.contacts;
 
 import android.support.v4.app.FragmentActivity;
 import android.support.v7.widget.RecyclerView;
@@ -9,8 +9,8 @@ import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.shared.ThemeManager;
+import com.soulnote.app.R;
+import com.soulnote.app.shared.ThemeManager;
 
 import java.util.List;
 

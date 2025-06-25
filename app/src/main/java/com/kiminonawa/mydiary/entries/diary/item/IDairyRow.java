@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.entries.diary.item;
+package com.soulnote.app.entries.diary.item;
 
 import android.view.View;
 

@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary;
+package com.soulnote.app;
 
 import org.junit.Test;
 

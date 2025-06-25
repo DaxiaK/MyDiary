@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.contacts;
+package com.soulnote.app.contacts;
 
 /**
  * Created by daxia on 2016/11/7.

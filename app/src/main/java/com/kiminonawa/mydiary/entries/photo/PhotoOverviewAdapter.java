@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.entries.photo;
+package com.soulnote.app.entries.photo;
 
 import android.content.Context;
 import android.net.Uri;
@@ -14,8 +14,8 @@ import com.facebook.drawee.view.SimpleDraweeView;
 import com.facebook.imagepipeline.common.ResizeOptions;
 import com.facebook.imagepipeline.request.ImageRequest;
 import com.facebook.imagepipeline.request.ImageRequestBuilder;
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.shared.ScreenHelper;
+import com.soulnote.app.R;
+import com.soulnote.app.shared.ScreenHelper;
 
 import java.util.ArrayList;
 import java.util.HashMap;
