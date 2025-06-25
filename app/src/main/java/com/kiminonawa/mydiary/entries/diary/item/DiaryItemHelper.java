@@ -1,11 +1,11 @@
-package com.kiminonawa.mydiary.entries.diary.item;
+package com.soulnote.app.entries.diary.item;
 
 import android.content.Context;
 import android.widget.LinearLayout;
 
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.shared.ScreenHelper;
-import com.kiminonawa.mydiary.shared.statusbar.ChinaPhoneHelper;
+import com.soulnote.app.R;
+import com.soulnote.app.shared.ScreenHelper;
+import com.soulnote.app.shared.statusbar.ChinaPhoneHelper;
 
 import java.util.ArrayList;
 import java.util.List;

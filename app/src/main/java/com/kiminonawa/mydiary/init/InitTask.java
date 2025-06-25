@@ -1,17 +1,17 @@
-package com.kiminonawa.mydiary.init;
+package com.soulnote.app.init;
 
 import android.content.Context;
 import android.graphics.Color;
 import android.os.AsyncTask;
 
-import com.kiminonawa.mydiary.BuildConfig;
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.db.DBManager;
-import com.kiminonawa.mydiary.entries.diary.DiaryInfoHelper;
-import com.kiminonawa.mydiary.entries.diary.item.IDairyRow;
-import com.kiminonawa.mydiary.main.topic.ITopic;
-import com.kiminonawa.mydiary.shared.OldVersionHelper;
-import com.kiminonawa.mydiary.shared.SPFManager;
+import com.soulnote.app.BuildConfig;
+import com.soulnote.app.R;
+import com.soulnote.app.db.DBManager;
+import com.soulnote.app.entries.diary.DiaryInfoHelper;
+import com.soulnote.app.entries.diary.item.IDairyRow;
+import com.soulnote.app.main.topic.ITopic;
+import com.soulnote.app.shared.OldVersionHelper;
+import com.soulnote.app.shared.SPFManager;
 
 /**
  * Version History

@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.entries.calendar;
+package com.soulnote.app.entries.calendar;
 
 import com.prolificinteractive.materialcalendarview.CalendarDay;
 import com.prolificinteractive.materialcalendarview.DayViewDecorator;

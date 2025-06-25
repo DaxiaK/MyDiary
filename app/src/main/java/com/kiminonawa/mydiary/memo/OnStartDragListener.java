@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.memo;
+package com.soulnote.app.memo;
 
 import android.support.v7.widget.RecyclerView;
 

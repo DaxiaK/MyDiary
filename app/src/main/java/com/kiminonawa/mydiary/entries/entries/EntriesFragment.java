@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.entries.entries;
+package com.soulnote.app.entries.entries;
 
 
 import android.content.Intent;
@@ -13,12 +13,12 @@ import android.widget.ImageView;
 import android.widget.RelativeLayout;
 import android.widget.TextView;
 
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.entries.BaseDiaryFragment;
-import com.kiminonawa.mydiary.entries.DiaryActivity;
-import com.kiminonawa.mydiary.entries.photo.PhotoOverviewActivity;
-import com.kiminonawa.mydiary.shared.ThemeManager;
-import com.kiminonawa.mydiary.shared.ViewTools;
+import com.soulnote.app.R;
+import com.soulnote.app.entries.BaseDiaryFragment;
+import com.soulnote.app.entries.DiaryActivity;
+import com.soulnote.app.entries.photo.PhotoOverviewActivity;
+import com.soulnote.app.shared.ThemeManager;
+import com.soulnote.app.shared.ViewTools;
 
 
 public class EntriesFragment extends BaseDiaryFragment implements

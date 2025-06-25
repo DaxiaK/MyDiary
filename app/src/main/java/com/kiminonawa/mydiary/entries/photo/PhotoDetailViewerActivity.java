@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.entries.photo;
+package com.soulnote.app.entries.photo;
 
 import android.annotation.TargetApi;
 import android.graphics.Color;
@@ -11,8 +11,8 @@ import android.view.Window;
 import android.view.WindowManager;
 import android.widget.Toast;
 
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.shared.ScreenHelper;
+import com.soulnote.app.R;
+import com.soulnote.app.shared.ScreenHelper;
 
 import java.util.ArrayList;
 

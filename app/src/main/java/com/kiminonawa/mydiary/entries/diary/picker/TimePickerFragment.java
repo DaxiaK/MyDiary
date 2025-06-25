@@ -1,11 +1,11 @@
-package com.kiminonawa.mydiary.entries.diary.picker;
+package com.soulnote.app.entries.diary.picker;
 
 import android.app.Dialog;
 import android.app.TimePickerDialog;
 import android.os.Bundle;
 import android.support.v4.app.DialogFragment;
 
-import com.kiminonawa.mydiary.shared.ThemeManager;
+import com.soulnote.app.shared.ThemeManager;
 
 import java.util.Calendar;
 

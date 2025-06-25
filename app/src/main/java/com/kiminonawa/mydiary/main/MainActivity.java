@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.main;
+package com.soulnote.app.main;
 
 import android.database.Cursor;
 import android.graphics.PorterDuff;
@@ -26,19 +26,19 @@ import com.h6ah4i.android.widget.advrecyclerview.draggable.RecyclerViewDragDropM
 import com.h6ah4i.android.widget.advrecyclerview.swipeable.RecyclerViewSwipeManager;
 import com.h6ah4i.android.widget.advrecyclerview.touchguard.RecyclerViewTouchActionGuardManager;
 import com.h6ah4i.android.widget.advrecyclerview.utils.WrapperAdapterUtils;
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.db.DBManager;
-import com.kiminonawa.mydiary.main.topic.Contacts;
-import com.kiminonawa.mydiary.main.topic.Diary;
-import com.kiminonawa.mydiary.main.topic.ITopic;
-import com.kiminonawa.mydiary.main.topic.Memo;
-import com.kiminonawa.mydiary.oobe.CustomViewTarget;
-import com.kiminonawa.mydiary.shared.FileManager;
-import com.kiminonawa.mydiary.shared.SPFManager;
-import com.kiminonawa.mydiary.shared.ThemeManager;
-import com.kiminonawa.mydiary.shared.gui.MyDiaryButton;
-import com.kiminonawa.mydiary.shared.statusbar.ChinaPhoneHelper;
-import com.kiminonawa.mydiary.shared.statusbar.OOBE;
+import com.soulnote.app.R;
+import com.soulnote.app.db.DBManager;
+import com.soulnote.app.main.topic.Contacts;
+import com.soulnote.app.main.topic.Diary;
+import com.soulnote.app.main.topic.ITopic;
+import com.soulnote.app.main.topic.Memo;
+import com.soulnote.app.oobe.CustomViewTarget;
+import com.soulnote.app.shared.FileManager;
+import com.soulnote.app.shared.SPFManager;
+import com.soulnote.app.shared.ThemeManager;
+import com.soulnote.app.shared.gui.MyDiaryButton;
+import com.soulnote.app.shared.statusbar.ChinaPhoneHelper;
+import com.soulnote.app.shared.statusbar.OOBE;
 
 import org.apache.commons.io.FileUtils;
 

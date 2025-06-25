@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.shared;
+package com.soulnote.app.shared;
 
 import android.content.Context;
 import android.graphics.drawable.ColorDrawable;

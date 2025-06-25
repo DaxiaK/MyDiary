@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.security;
+package com.soulnote.app.security;
 
 import android.content.Intent;
 import android.graphics.PorterDuff;
@@ -10,13 +10,13 @@ import android.widget.ImageButton;
 import android.widget.ImageView;
 import android.widget.TextView;
 
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.main.MainActivity;
-import com.kiminonawa.mydiary.shared.Encryption;
-import com.kiminonawa.mydiary.shared.MyDiaryApplication;
-import com.kiminonawa.mydiary.shared.SPFManager;
-import com.kiminonawa.mydiary.shared.ThemeManager;
-import com.kiminonawa.mydiary.shared.statusbar.ChinaPhoneHelper;
+import com.soulnote.app.R;
+import com.soulnote.app.main.MainActivity;
+import com.soulnote.app.shared.Encryption;
+import com.soulnote.app.shared.MyDiaryApplication;
+import com.soulnote.app.shared.SPFManager;
+import com.soulnote.app.shared.ThemeManager;
+import com.soulnote.app.shared.statusbar.ChinaPhoneHelper;
 
 /**
  * Created by daxia on 2017/1/10.

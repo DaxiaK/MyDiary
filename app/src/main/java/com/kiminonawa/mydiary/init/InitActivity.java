@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.init;
+package com.soulnote.app.init;
 
 import android.app.Activity;
 import android.content.Intent;
@@ -7,12 +7,12 @@ import android.os.Handler;
 import android.view.View;
 import android.widget.TextView;
 
-import com.kiminonawa.mydiary.BuildConfig;
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.main.MainActivity;
-import com.kiminonawa.mydiary.security.PasswordActivity;
-import com.kiminonawa.mydiary.shared.MyDiaryApplication;
-import com.kiminonawa.mydiary.shared.SPFManager;
+import com.soulnote.app.BuildConfig;
+import com.soulnote.app.R;
+import com.soulnote.app.main.MainActivity;
+import com.soulnote.app.security.PasswordActivity;
+import com.soulnote.app.shared.MyDiaryApplication;
+import com.soulnote.app.shared.SPFManager;
 
 
 public class InitActivity extends Activity implements InitTask.InitCallBack {

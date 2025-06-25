@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.entries.diary.item;
+package com.soulnote.app.entries.diary.item;
 
 /**
  * Created by daxia on 2016/11/21.

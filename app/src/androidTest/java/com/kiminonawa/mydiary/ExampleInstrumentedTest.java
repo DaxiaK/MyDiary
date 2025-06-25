@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary;
+package com.soulnote.app;
 
 import android.content.Context;
 import android.support.test.InstrumentationRegistry;

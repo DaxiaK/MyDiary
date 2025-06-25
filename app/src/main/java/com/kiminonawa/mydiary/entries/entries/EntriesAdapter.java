@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.entries.entries;
+package com.soulnote.app.entries.entries;
 
 import android.support.annotation.ColorInt;
 import android.support.v7.widget.RecyclerView;
@@ -9,10 +9,10 @@ import android.widget.ImageView;
 import android.widget.RelativeLayout;
 import android.widget.TextView;
 
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.entries.diary.DiaryInfoHelper;
-import com.kiminonawa.mydiary.shared.EditMode;
-import com.kiminonawa.mydiary.shared.ThemeManager;
+import com.soulnote.app.R;
+import com.soulnote.app.entries.diary.DiaryInfoHelper;
+import com.soulnote.app.shared.EditMode;
+import com.soulnote.app.shared.ThemeManager;
 
 import java.text.DateFormat;
 import java.text.SimpleDateFormat;

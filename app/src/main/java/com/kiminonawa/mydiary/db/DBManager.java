@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.db;
+package com.soulnote.app.db;
 
 import android.content.ContentValues;
 import android.content.Context;

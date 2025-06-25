@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.entries.diary;
+package com.soulnote.app.entries.diary;
 
 
 import android.app.DatePickerDialog;
@@ -41,24 +41,24 @@ import com.google.android.gms.common.GooglePlayServicesRepairableException;
 import com.google.android.gms.location.places.Place;
 import com.google.android.gms.location.places.ui.PlacePicker;
 import com.google.gson.Gson;
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.backup.obj.BUDiaryEntries;
-import com.kiminonawa.mydiary.backup.obj.BUDiaryItem;
-import com.kiminonawa.mydiary.entries.BaseDiaryFragment;
-import com.kiminonawa.mydiary.entries.DiaryActivity;
-import com.kiminonawa.mydiary.entries.diary.item.DiaryItemHelper;
-import com.kiminonawa.mydiary.entries.diary.item.DiaryPhoto;
-import com.kiminonawa.mydiary.entries.diary.item.DiaryText;
-import com.kiminonawa.mydiary.entries.diary.item.DiaryTextTag;
-import com.kiminonawa.mydiary.entries.diary.item.IDairyRow;
-import com.kiminonawa.mydiary.entries.diary.picker.DatePickerFragment;
-import com.kiminonawa.mydiary.entries.diary.picker.TimePickerFragment;
-import com.kiminonawa.mydiary.shared.FileManager;
-import com.kiminonawa.mydiary.shared.PermissionHelper;
-import com.kiminonawa.mydiary.shared.SPFManager;
-import com.kiminonawa.mydiary.shared.ThemeManager;
-import com.kiminonawa.mydiary.shared.TimeTools;
-import com.kiminonawa.mydiary.shared.ViewTools;
+import com.soulnote.app.R;
+import com.soulnote.app.backup.obj.BUDiaryEntries;
+import com.soulnote.app.backup.obj.BUDiaryItem;
+import com.soulnote.app.entries.BaseDiaryFragment;
+import com.soulnote.app.entries.DiaryActivity;
+import com.soulnote.app.entries.diary.item.DiaryItemHelper;
+import com.soulnote.app.entries.diary.item.DiaryPhoto;
+import com.soulnote.app.entries.diary.item.DiaryText;
+import com.soulnote.app.entries.diary.item.DiaryTextTag;
+import com.soulnote.app.entries.diary.item.IDairyRow;
+import com.soulnote.app.entries.diary.picker.DatePickerFragment;
+import com.soulnote.app.entries.diary.picker.TimePickerFragment;
+import com.soulnote.app.shared.FileManager;
+import com.soulnote.app.shared.PermissionHelper;
+import com.soulnote.app.shared.SPFManager;
+import com.soulnote.app.shared.ThemeManager;
+import com.soulnote.app.shared.TimeTools;
+import com.soulnote.app.shared.ViewTools;
 
 import java.lang.ref.WeakReference;
 import java.text.SimpleDateFormat;

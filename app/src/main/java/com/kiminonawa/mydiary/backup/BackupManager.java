@@ -1,9 +1,9 @@
-package com.kiminonawa.mydiary.backup;
+package com.soulnote.app.backup;
 
-import com.kiminonawa.mydiary.BuildConfig;
-import com.kiminonawa.mydiary.backup.obj.BUContactsEntries;
-import com.kiminonawa.mydiary.backup.obj.BUDiaryEntries;
-import com.kiminonawa.mydiary.backup.obj.BUMemoEntries;
+import com.soulnote.app.BuildConfig;
+import com.soulnote.app.backup.obj.BUContactsEntries;
+import com.soulnote.app.backup.obj.BUDiaryEntries;
+import com.soulnote.app.backup.obj.BUMemoEntries;
 
 import java.util.ArrayList;
 import java.util.List;

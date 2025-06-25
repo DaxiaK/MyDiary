@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.main;
+package com.soulnote.app.main;
 
 import android.app.Dialog;
 import android.app.DialogFragment;
@@ -14,9 +14,9 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.TextView;
 
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.entries.DiaryActivity;
-import com.kiminonawa.mydiary.shared.ThemeManager;
+import com.soulnote.app.R;
+import com.soulnote.app.entries.DiaryActivity;
+import com.soulnote.app.shared.ThemeManager;
 
 
 /**

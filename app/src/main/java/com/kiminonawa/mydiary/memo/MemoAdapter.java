@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.memo;
+package com.soulnote.app.memo;
 
 import android.graphics.Color;
 import android.support.v4.app.FragmentActivity;
@@ -15,11 +15,11 @@ import android.widget.ImageView;
 import android.widget.RelativeLayout;
 import android.widget.TextView;
 
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.db.DBManager;
-import com.kiminonawa.mydiary.shared.EditMode;
-import com.kiminonawa.mydiary.shared.ScreenHelper;
-import com.kiminonawa.mydiary.shared.ThemeManager;
+import com.soulnote.app.R;
+import com.soulnote.app.db.DBManager;
+import com.soulnote.app.shared.EditMode;
+import com.soulnote.app.shared.ScreenHelper;
+import com.soulnote.app.shared.ThemeManager;
 import com.marshalchen.ultimaterecyclerview.itemTouchHelper.ItemTouchHelperViewHolder;
 
 import java.util.Collections;

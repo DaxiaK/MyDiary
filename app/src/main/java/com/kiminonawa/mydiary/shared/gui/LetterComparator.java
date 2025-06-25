@@ -1,6 +1,6 @@
-package com.kiminonawa.mydiary.shared.gui;
+package com.soulnote.app.shared.gui;
 
-import com.kiminonawa.mydiary.contacts.ContactsEntity;
+import com.soulnote.app.contacts.ContactsEntity;
 
 import java.util.Comparator;
 

@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.entries;
+package com.soulnote.app.entries;
 
 import android.database.Cursor;
 import android.os.Bundle;
@@ -19,15 +19,15 @@ import android.widget.TextView;
 import com.google.android.gms.common.ConnectionResult;
 import com.google.android.gms.common.api.GoogleApiClient;
 import com.google.android.gms.location.places.Places;
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.db.DBManager;
-import com.kiminonawa.mydiary.entries.calendar.CalendarFragment;
-import com.kiminonawa.mydiary.entries.diary.DiaryFragment;
-import com.kiminonawa.mydiary.entries.diary.item.IDairyRow;
-import com.kiminonawa.mydiary.entries.entries.EntriesEntity;
-import com.kiminonawa.mydiary.entries.entries.EntriesFragment;
-import com.kiminonawa.mydiary.shared.ThemeManager;
-import com.kiminonawa.mydiary.shared.statusbar.ChinaPhoneHelper;
+import com.soulnote.app.R;
+import com.soulnote.app.db.DBManager;
+import com.soulnote.app.entries.calendar.CalendarFragment;
+import com.soulnote.app.entries.diary.DiaryFragment;
+import com.soulnote.app.entries.diary.item.IDairyRow;
+import com.soulnote.app.entries.entries.EntriesEntity;
+import com.soulnote.app.entries.entries.EntriesFragment;
+import com.soulnote.app.shared.ThemeManager;
+import com.soulnote.app.shared.statusbar.ChinaPhoneHelper;
 
 import java.util.ArrayList;
 import java.util.Date;

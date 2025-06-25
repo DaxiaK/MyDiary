@@ -90,3 +90,51 @@
 <color name="bright_mode_bg">#FFFFFF</color>
 <color name="dark_mode_bg">#1F1F1F</color>
 <color name="amoled_mode_bg">#000000</color>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#6200EE</color>
+    <color name="primary_variant">#3700B3</color>
+    <color name="secondary">#03DAC6</color>
+    <color name="secondary_variant">#018786</color>
+    
+    <!-- Background Colors -->
+    <color name="background_light">#FFFFFF</color>
+    <color name="background_dark">#121212</color>
+    <color name="background_amoled">#000000</color>
+    
+    <!-- Surface Colors -->
+    <color name="surface_light">#FFFFFF</color>
+    <color name="surface_dark">#1F1F1F</color>
+    <color name="surface_amoled">#000000</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary_light">#000000</color>
+    <color name="text_primary_dark">#FFFFFF</color>
+    <color name="text_secondary_light">#757575</color>
+    <color name="text_secondary_dark">#BDBDBD</color>
+    
+    <!-- Mood Colors -->
+    <color name="mood_very_happy">#4CAF50</color>
+    <color name="mood_happy">#8BC34A</color>
+    <color name="mood_neutral">#FFC107</color>
+    <color name="mood_sad">#FF9800</color>
+    <color name="mood_very_sad">#F44336</color>
+    
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#667eea</color>
+    <color name="gradient_end">#764ba2</color>
+    
+    <!-- Weather Colors -->
+    <color name="weather_sunny">#FFD54F</color>
+    <color name="weather_cloudy">#90A4AE</color>
+    <color name="weather_rainy">#42A5F5</color>
+    <color name="weather_snowy">#E1F5FE</color>
+    <color name="weather_foggy">#B0BEC5</color>
+    <color name="weather_windy">#81C784</color>
+    
+    <!-- Status Colors -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FF9800</color>
+    <color name="error">#F44336</color>
+    <color name="info">#2196F3</color>
+</resources>

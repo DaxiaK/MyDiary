@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.memo;
+package com.soulnote.app.memo;
 
 import android.app.Dialog;
 import android.content.Context;
@@ -14,10 +14,10 @@ import android.view.WindowManager;
 import android.widget.EditText;
 import android.widget.Toast;
 
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.db.DBManager;
-import com.kiminonawa.mydiary.shared.ThemeManager;
-import com.kiminonawa.mydiary.shared.gui.MyDiaryButton;
+import com.soulnote.app.R;
+import com.soulnote.app.db.DBManager;
+import com.soulnote.app.shared.ThemeManager;
+import com.soulnote.app.shared.gui.MyDiaryButton;
 
 /**
  * Created by daxia on 2016/10/27.

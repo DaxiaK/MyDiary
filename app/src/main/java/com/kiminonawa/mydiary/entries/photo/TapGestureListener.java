@@ -1,11 +1,11 @@
-package com.kiminonawa.mydiary.entries.photo;
+package com.soulnote.app.entries.photo;
 
 import android.view.MotionEvent;
 import android.view.View;
 
 import com.facebook.samples.zoomable.DoubleTapGestureListener;
 import com.facebook.samples.zoomable.ZoomableDraweeView;
-import com.kiminonawa.mydiary.shared.ScreenHelper;
+import com.soulnote.app.shared.ScreenHelper;
 
 /**
  * Created by daxia on 2017/4/20.

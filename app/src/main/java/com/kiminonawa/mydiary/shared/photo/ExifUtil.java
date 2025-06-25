@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.shared.photo;
+package com.soulnote.app.shared.photo;
 
 
 import android.content.Context;
@@ -7,7 +7,7 @@ import android.graphics.Matrix;
 import android.media.ExifInterface;
 import android.net.Uri;
 
-import com.kiminonawa.mydiary.shared.FileManager;
+import com.soulnote.app.shared.FileManager;
 
 import java.io.IOException;
 

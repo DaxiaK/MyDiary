@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.shared.gui;
+package com.soulnote.app.shared.gui;
 
 import android.app.Activity;
 import android.net.Uri;
@@ -15,9 +15,9 @@ import com.facebook.imagepipeline.common.ResizeOptions;
 import com.facebook.imagepipeline.common.RotationOptions;
 import com.facebook.imagepipeline.request.ImageRequest;
 import com.facebook.imagepipeline.request.ImageRequestBuilder;
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.entries.diary.item.DiaryItemHelper;
-import com.kiminonawa.mydiary.shared.ScreenHelper;
+import com.soulnote.app.R;
+import com.soulnote.app.entries.diary.item.DiaryItemHelper;
+import com.soulnote.app.shared.ScreenHelper;
 
 /**
  * Created by daxia on 2016/11/20.

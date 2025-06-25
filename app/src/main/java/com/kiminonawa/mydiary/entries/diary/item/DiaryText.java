@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.entries.diary.item;
+package com.soulnote.app.entries.diary.item;
 
 import android.content.Context;
 import android.graphics.Color;
@@ -6,7 +6,7 @@ import android.view.Gravity;
 import android.view.View;
 import android.widget.EditText;
 
-import com.kiminonawa.mydiary.shared.ScreenHelper;
+import com.soulnote.app.shared.ScreenHelper;
 
 /**
  * Created by daxia on 2016/11/19.

@@ -1,11 +1,11 @@
-package com.kiminonawa.mydiary.entries.entries;
+package com.soulnote.app.entries.entries;
 
 import android.content.Context;
 import android.os.AsyncTask;
 import android.widget.Toast;
 
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.shared.FileManager;
+import com.soulnote.app.R;
+import com.soulnote.app.shared.FileManager;
 
 import java.io.File;
 

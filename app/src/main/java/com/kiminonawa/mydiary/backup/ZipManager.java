@@ -1,9 +1,9 @@
-package com.kiminonawa.mydiary.backup;
+package com.soulnote.app.backup;
 
 import android.content.Context;
 import android.util.Log;
 
-import com.kiminonawa.mydiary.shared.FileManager;
+import com.soulnote.app.shared.FileManager;
 
 import java.io.BufferedInputStream;
 import java.io.BufferedOutputStream;

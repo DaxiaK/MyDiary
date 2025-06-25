@@ -1,10 +1,10 @@
-package com.kiminonawa.mydiary.entries.diary.item;
+package com.soulnote.app.entries.diary.item;
 
 import android.app.Activity;
 import android.net.Uri;
 import android.view.View;
 
-import com.kiminonawa.mydiary.shared.gui.DiaryPhotoLayout;
+import com.soulnote.app.shared.gui.DiaryPhotoLayout;
 
 /**
  * Created by daxia on 2016/11/19.

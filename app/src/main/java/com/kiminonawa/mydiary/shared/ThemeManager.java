@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.shared;
+package com.soulnote.app.shared;
 
 import android.app.AlertDialog;
 import android.content.Context;
@@ -11,9 +11,9 @@ import android.graphics.drawable.StateListDrawable;
 import android.os.Build;
 import android.support.v4.media.RatingCompat;
 
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.main.topic.ITopic;
-import com.kiminonawa.mydiary.shared.statusbar.ChinaPhoneHelper;
+import com.soulnote.app.R;
+import com.soulnote.app.main.topic.ITopic;
+import com.soulnote.app.shared.statusbar.ChinaPhoneHelper;
 
 import java.io.File;
 

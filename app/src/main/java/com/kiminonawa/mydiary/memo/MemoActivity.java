@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.memo;
+package com.soulnote.app.memo;
 
 import android.database.Cursor;
 import android.os.Bundle;
@@ -11,11 +11,11 @@ import android.widget.ImageView;
 import android.widget.RelativeLayout;
 import android.widget.TextView;
 
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.db.DBManager;
-import com.kiminonawa.mydiary.shared.ThemeManager;
-import com.kiminonawa.mydiary.shared.ViewTools;
-import com.kiminonawa.mydiary.shared.statusbar.ChinaPhoneHelper;
+import com.soulnote.app.R;
+import com.soulnote.app.db.DBManager;
+import com.soulnote.app.shared.ThemeManager;
+import com.soulnote.app.shared.ViewTools;
+import com.soulnote.app.shared.statusbar.ChinaPhoneHelper;
 
 import java.util.ArrayList;
 import java.util.List;

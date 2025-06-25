@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.contacts;
+package com.soulnote.app.contacts;
 
 import android.content.Context;
 import android.util.AttributeSet;
@@ -9,8 +9,8 @@ import android.view.View;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.shared.ColorTools;
+import com.soulnote.app.R;
+import com.soulnote.app.shared.ColorTools;
 
 import java.util.ArrayList;
 import java.util.List;

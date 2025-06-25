@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.entries.diary;
+package com.soulnote.app.entries.diary;
 
 import android.content.Context;
 import android.view.LayoutInflater;
@@ -7,8 +7,8 @@ import android.view.ViewGroup;
 import android.widget.ArrayAdapter;
 import android.widget.ImageView;
 
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.shared.ThemeManager;
+import com.soulnote.app.R;
+import com.soulnote.app.shared.ThemeManager;
 
 /**
  * Created by daxia on 2016/10/31.

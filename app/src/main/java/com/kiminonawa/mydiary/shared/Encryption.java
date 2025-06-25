@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.shared;
+package com.soulnote.app.shared;
 
 import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;

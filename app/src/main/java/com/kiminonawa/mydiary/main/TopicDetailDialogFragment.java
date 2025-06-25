@@ -1,4 +1,4 @@
-package com.kiminonawa.mydiary.main;
+package com.soulnote.app.main;
 
 import android.app.Dialog;
 import android.content.Context;
@@ -21,12 +21,12 @@ import android.widget.RelativeLayout;
 import android.widget.Spinner;
 import android.widget.Toast;
 
-import com.kiminonawa.mydiary.R;
-import com.kiminonawa.mydiary.main.topic.ITopic;
-import com.kiminonawa.mydiary.shared.FileManager;
-import com.kiminonawa.mydiary.shared.PermissionHelper;
-import com.kiminonawa.mydiary.shared.ThemeManager;
-import com.kiminonawa.mydiary.shared.gui.MyDiaryButton;
+import com.soulnote.app.R;
+import com.soulnote.app.main.topic.ITopic;
+import com.soulnote.app.shared.FileManager;
+import com.soulnote.app.shared.PermissionHelper;
+import com.soulnote.app.shared.ThemeManager;
+import com.soulnote.app.shared.gui.MyDiaryButton;
 import com.yalantis.ucrop.UCrop;
 
 import java.io.File;

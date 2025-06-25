@@ -1,10 +1,10 @@
-package com.kiminonawa.mydiary.shared;
+package com.soulnote.app.shared;
 
 import android.content.Context;
 import android.content.SharedPreferences;
 
-import com.kiminonawa.mydiary.BuildConfig;
-import com.kiminonawa.mydiary.R;
+import com.soulnote.app.BuildConfig;
+import com.soulnote.app.R;
 
 
 /**
