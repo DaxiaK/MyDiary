@@ -1,17 +1,19 @@
 apply plugin: 'com.android.library'
 
 dependencies {
-    compile "com.nineoldandroids:library:${NINEOLDANDROID_VERSION}"
-    provided "com.android.support:support-annotations:${SUPPORT_LIB_VERSION}"
-    provided "com.android.support:support-core-utils:${SUPPORT_LIB_VERSION}"
-    provided "com.google.code.findbugs:jsr305:${JSR_305_VERSION}"
-    compile 'com.facebook.fresco:drawee:1.2.0'
-    compile 'com.facebook.fresco:fbcore:1.2.0'
-    compile 'com.facebook.fresco:imagepipeline:1.2.0'
-    compile project(':gestures')
+    implementation "com.nineoldandroids:library:${NINEOLDANDROID_VERSION}"
+    compileOnly "com.android.support:support-annotations:${SUPPORT_LIB_VERSION}"
+    compileOnly "com.android.support:support-core-utils:${SUPPORT_LIB_VERSION}"
+    compileOnly "com.google.code.findbugs:jsr305:${JSR_305_VERSION}"
+    implementation 'com.facebook.fresco:drawee:1.2.0'
+    implementation 'com.facebook.fresco:fbcore:1.2.0'
+    implementation 'com.facebook.fresco:imagepipeline:1.2.0'
+    implementation project(':gestures')
 }
 
+
 android {
+    namespace 'com.facebook.samples.zoomable'
     compileSdkVersion 25
     buildToolsVersion '25.0.1'
 

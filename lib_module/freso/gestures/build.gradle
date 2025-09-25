@@ -2,15 +2,16 @@ apply plugin: 'com.android.library'
 
 dependencies {
 
-    testCompile "junit:junit:4.12"
-    testCompile "org.mockito:mockito-core:${MOCKITO_CORE_VERSION}"
-    testCompile("org.robolectric:robolectric:${ROBOLECTRIC_VERSION}") {
+    testImplementation "junit:junit:4.12"
+    testImplementation "org.mockito:mockito-core:${MOCKITO_CORE_VERSION}"
+    testImplementation ("org.robolectric:robolectric:${ROBOLECTRIC_VERSION}") {
         exclude group: 'commons-logging', module: 'commons-logging'
         exclude group: 'org.apache.httpcomponents', module: 'httpclient'
     }
 }
 
 android {
+    namespace 'com.facebook.samples.gestures'
     compileSdkVersion 25
     buildToolsVersion '25.0.1'
 
